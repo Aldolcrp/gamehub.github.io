@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Refleks Raja</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="main-menu-container" class="container active">
+        <h1 class="main-title-entry">Refleks Raja</h1>
+        <input type="text" id="name-input" placeholder="Masukkan Nama Anda" maxlength="10">
+        <button id="play-button" class="menu-button">Mulai Bermain</button>
+    </div>
+
+    <div id="room-selection-container" class="container">
+        <h2 class="page-title">Pilih Room</h2>
+        <button id="create-room-button" class="menu-button">Buat Room Baru</button>
+        <div class="join-room-section">
+            <input type="text" id="room-code-input" placeholder="Masukkan Kode Room" maxlength="10">
+            <button id="join-room-button" class="menu-button">Gabung Room</button>
+        </div>
+        <button id="back-to-main-menu-button" class="back-button">Kembali</button>
+    </div>
+
+    <div id="lobby-container" class="container">
+        <h2 class="page-title">Lobi Room</h2>
+        <div class="room-info">Kode Room: <span id="room-code-display">WAITING...</span></div>
+        <h3>Pemain:</h3>
+        <ul id="lobby-player-list">
+            </ul>
+        <button id="start-game-button" class="menu-button">Mulai Game</button>
+        <button id="leave-room-button" class="back-button">Keluar Room</button>
+    </div>
+    
+    <div id="game-container" class="container">
+        <div id="info-display">
+            <h1 id="main-title">Refleks Raja</h1>
+            <div id="status-message">Menunggu...</div>
+            <div id="instruction-display"></div>
+            <div id="timer-display"></div>
+        </div>
+        <div id="platforms-container"></div>
+        <div id="controls-container">
+            <div class="control-group" id="color-controls">
+                <button class="control-btn color-btn" id="btn-red" data-type="color" data-value="red"></button>
+                <button class="control-btn color-btn" id="btn-blue" data-type="color" data-value="blue"></button>
+                <button class="control-btn color-btn" id="btn-green" data-type="color" data-value="green"></button>
+                <button class="control-btn color-btn" id="btn-yellow" data-type="color" data-value="yellow"></button>
+            </div>
+            <div class="control-group" id="shape-controls">
+                <button class="control-btn shape-btn" id="btn-square" data-type="shape" data-value="square">■</button>
+                <button class="control-btn shape-btn" id="btn-circle" data-type="shape" data-value="circle">●</button>
+                <button class="control-btn shape-btn" id="btn-triangle" data-type="shape" data-value="triangle">▲</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>Buatan Aldo Dalkaty</p>
+    </footer>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="client.js"></script>
+</body>
+</html>
